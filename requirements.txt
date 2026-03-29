@@ -1,0 +1,6 @@
+pandas
+langchain
+langchain-chroma
+langchain-groq
+python-dotenv
+uuid
